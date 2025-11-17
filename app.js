@@ -134,6 +134,8 @@
 //     return true;
 // }
 
+
+
 // let word = prompt("soz daxil edin"); 
 
 // if (Palidrome(word)){
@@ -141,6 +143,27 @@
 // } else {
 //     console.log(`${word} palidrom deyil`);
 // }
+
+
+// let word = prompt("soz daxil edin"); 
+
+// if (Palidrome(word)){
+//     console.log(`${word} palidromdur`);
+// } else {
+//     console.log(`${word} palidrom deyil`);
+// }
+
+
+// let word = prompt("soz daxil edin"); 
+
+// if (Palidrome(word)){
+//     console.log(`${word} palidromdur`);
+// } else {
+//     console.log(`${word} palidrom deyil`);
+// }
+
+
+
 
 
 
